@@ -1,0 +1,41 @@
+# ── Navigation ───────────────────────────────────────────────────
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
+
+# ── Listing ──────────────────────────────────────────────────────
+alias ls='ls --color=auto'
+alias ll='ls -la'
+alias la='ls -A'
+alias l='ls -CF'
+
+# ── Git ──────────────────────────────────────────────────────────
+alias g='git'
+alias gs='git status'
+alias ga='git add'
+alias gc='git commit -m'
+alias gp='git push'
+alias gl='git log --oneline --graph --decorate -20'
+alias gd='git diff'
+alias gco='git checkout'
+alias gcb='git checkout -b'
+
+# ── Neovim ───────────────────────────────────────────────────────
+alias v='nvim'
+alias vim='nvim'
+
+# ── System ───────────────────────────────────────────────────────
+alias reload='source ~/.zshrc'
+alias path='echo -e ${PATH//:/\\n}'
+alias ports='netstat -tulanp'
+
+# ── Safety ───────────────────────────────────────────────────────
+alias rm='rm -i'
+alias cp='cp -i'
+alias mv='mv -i'
+
+# ── Quick edit ───────────────────────────────────────────────────
+alias ez='$EDITOR ~/.zshrc'
+alias sz='source ~/.zshrc'
+alias ea='$EDITOR ~/.config/shell/aliases'
+alias ef='$EDITOR ~/.config/shell/functions'
